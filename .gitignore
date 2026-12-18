@@ -1,0 +1,13 @@
+.env*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.log
+.DS_Store
+node_modules/
+private/
+transcripts/
+wallet*
+credentials*
